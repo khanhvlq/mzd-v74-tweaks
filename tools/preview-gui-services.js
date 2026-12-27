@@ -289,6 +289,7 @@
             main_menu_order_custom: false,
             main_menu_order: defaultMainMenuOrder,
             usb_reconnect_notification: true,
+            nav_sd_notification: true,
             audio_order_custom: false,
             fuel_ending_delay: 7,
             audio_order: defaultAudioOrder,
